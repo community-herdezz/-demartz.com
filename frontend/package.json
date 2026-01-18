@@ -20,7 +20,7 @@
     "@fluent/bundle": "^0.19.1",
     "@fluent/langneg": "^0.7.0",
     "@fluent/react": "^0.15.2",
-    "@mozilla-protocol/core": "^17.0.1",
+    "@mozilla-protocol/core": "^22.0.0",
     "@stripe/stripe-js": "^8.5.3",
     "@next/third-parties": "^15.5.6",
     "chokidar-cli": "^3.0.0",
